@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-28 02:47 AM EST",
+    "last_updated": "2026-11-29 01:24 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
@@ -14,9 +14,9 @@
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.95,
-            "change": -99.15
+            "price": 0.94,
+            "change": -179.4
         }
     },
-    "daily_script": "Alright, what a day in the markets! Your long-term bags just got a sweet boost today. The S&P 500, your good old SPY, jumped over 1.6% and tech, the QQQ, was absolutely on fire, up nearly 2.7%! Green lights everywhere for stocks, feeling good if you\u2019re holding the big stuff.\n\nNow, let's talk crypto. XRP? Yikes. It took a wild, almost 99% dive today. A serious reminder that crypto can be a rollercoaster, but that's just one asset in a much bigger game. Keep your cool.\n\nSo, stocks looking strong, crypto showing its wild side. Just another day building that wealth. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Alright, what a day! Markets are buzzing! The S&P 500, our SPY, jumped over one-point-six percent. Nasdaq, QQQ, absolutely rocketed up almost two-point-seven percent! Tech stocks are having a serious party, pushing those green numbers. It\u2019s a great day for your long-term equity bags. Now, over in crypto, XRP? Whoa. It took a massive, massive hit today. A big red day there, showing that classic crypto volatility. But hey, it's all part of the journey. We're building for the long haul. Keep your cool. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
