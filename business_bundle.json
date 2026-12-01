@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-11-29 01:24 AM EST",
+    "last_updated": "2026-12-01 09:25 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 728.32,
-            "change": 1.62
+            "price": 732.92,
+            "change": 0.63
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 650.99,
-            "change": 2.69
+            "price": 658.15,
+            "change": 1.1
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.94,
-            "change": -179.4
+            "price": 0.96,
+            "change": 1.48
         }
     },
-    "daily_script": "Alright, what a day! Markets are buzzing! The S&P 500, our SPY, jumped over one-point-six percent. Nasdaq, QQQ, absolutely rocketed up almost two-point-seven percent! Tech stocks are having a serious party, pushing those green numbers. It\u2019s a great day for your long-term equity bags. Now, over in crypto, XRP? Whoa. It took a massive, massive hit today. A big red day there, showing that classic crypto volatility. But hey, it's all part of the journey. We're building for the long haul. Keep your cool. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Alright future millionaires, check the vibe today! The markets are saying 'hello green!' Your S&P 500 bag, that's SPY, it's up a solid 0.63%, cruising comfortably. And if you love tech, Nasdaq, our QQQ, was even punchier, jumping 1.1% higher. Looking good for those long-term plays! But wait, there\u2019s more! XRP, our crypto friend, not just holding strong, but flexing with a sweet 1.48% pop. So yeah, today\u2019s report card? Mostly A\u2019s across the board. Just another day building those bags, no drama, just steady growth. Keep stacking! Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
