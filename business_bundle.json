@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-02 04:15 PM EST",
+    "last_updated": "2026-12-03 08:35 PM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 739.69,
-            "change": 0.09
+            "price": 738.68,
+            "change": -0.02
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 666.41,
-            "change": -0.54
+            "price": 671.99,
+            "change": 0.86
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.94,
-            "change": -1.02
+            "price": 0.85,
+            "change": -8.36
         }
     },
-    "daily_script": "What is up, bag builders! Today the market is giving off major chill Sunday vibes. No panic, just steady moves. The S&P 500 barely blinked, ticking up a tiny fraction to seven thirty-nine sixty-nine. Totally flat, totally fine. Meanwhile, tech over on the Nasdaq cooled off just a half a percent down to six sixty-six forty-one, giving us a nice little breather after a massive run. Even crypto is taking a nap, with XRP sliding about one percent to ninety-four cents. Nothing to sweat here, just normal market breathing room while we stack for the long haul. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "What is up, family! Let's talk today's market vibe without the panic. \n\nThe S&P barely blinked, sitting flat at 738 dollars. Total snoozefest, which honestly? We love to see. Meanwhile, the Nasdaq showed up with some real energy, climbing nearly one percent to 671 dollars. Tech is still doing the heavy lifting for our long-term bags. \n\nCrypto land, though? Ouch. XRP took a swift hit, dropping over eight percent down to 85 cents. Look, crypto swings hard. That is just the game. Stay zen, zoom out, and keep stacking what you can afford. \n\nWant to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
