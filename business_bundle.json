@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-07 01:55 AM EST",
+    "last_updated": "2026-12-08 06:47 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 728.08,
-            "change": -1.5
+            "price": 721.14,
+            "change": -0.95
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 654.41,
-            "change": -2.64
+            "price": 644.16,
+            "change": -1.57
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.77,
-            "change": 318.33
+            "price": 0.8,
+            "change": 37.87
         }
     },
-    "daily_script": "Alright, family, let's talk about today's market vibe. Wall Street woke up on the wrong side of the bed. The S&P dipped one and a half percent down to seven twenty-eight, and the Nasdaq took a harder hit, sliding over two and a half percent to six fifty-four. Tech is cooling off, but no panic here, we play the long game. Meanwhile, look at crypto. XRP just pulled off an absolute monster move, rocketing over three hundred percent to seventy-seven cents today. What a wild ride! Red in the traditional markets, absolute fireworks in crypto. It is all about balance, zooming out, and keeping your eyes on building that long-term bag. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Stocks took a little breather today, but honestly? No sweat. The S&P dipped about zero-point-nine percent to seven twenty-one, and the Nasdaq pulled back one-point-five percent to six forty-four. Totally normal cool-down after a massive run. Zoom out, builders\u2014this is just a routine discount day for your long-term bags. Meanwhile, crypto is doing its absolute thing. XRP exploded nearly thirty-eight percent today, sitting at eighty cents. When the market shifts gears like this, you just roll with it. Stay steady, keep stacking, and don\u2019t let the daily noise mess with your vision. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
