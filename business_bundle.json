@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-08 06:47 AM EST",
+    "last_updated": "2026-12-09 04:52 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 721.14,
-            "change": -0.95
+            "price": 724.36,
+            "change": 0.45
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 644.16,
-            "change": -1.57
+            "price": 649.73,
+            "change": 0.86
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.8,
-            "change": 37.87
+            "price": 0.79,
+            "change": -50.51
         }
     },
-    "daily_script": "Stocks took a little breather today, but honestly? No sweat. The S&P dipped about zero-point-nine percent to seven twenty-one, and the Nasdaq pulled back one-point-five percent to six forty-four. Totally normal cool-down after a massive run. Zoom out, builders\u2014this is just a routine discount day for your long-term bags. Meanwhile, crypto is doing its absolute thing. XRP exploded nearly thirty-eight percent today, sitting at eighty cents. When the market shifts gears like this, you just roll with it. Stay steady, keep stacking, and don\u2019t let the daily noise mess with your vision. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Green day, good vibes, let's talk bags. Wall Street kept the momentum rolling today. The S&P 500 ticked up forty-five percent to seventy-four dollars, and the Nasdaq outpaced it, jumping nearly a full percent to six-forty-nine. Steady wins the long game, folks. But crypto? Oof. XRP took an absolute nosedive, crashing over fifty percent down to seventy-nine cents. Wild swings happen, which is why we don't panic. Long-term wealth is a marathon, not a sprint. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
