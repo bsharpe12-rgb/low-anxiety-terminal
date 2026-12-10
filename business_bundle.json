@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-09 04:52 AM EST",
+    "last_updated": "2026-12-10 08:54 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 724.36,
-            "change": 0.45
+            "price": 724.75,
+            "change": 0.05
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 649.73,
-            "change": 0.86
+            "price": 653.69,
+            "change": 0.61
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.79,
-            "change": -50.51
+            "price": 0.8,
+            "change": -2.2
         }
     },
-    "daily_script": "Green day, good vibes, let's talk bags. Wall Street kept the momentum rolling today. The S&P 500 ticked up forty-five percent to seventy-four dollars, and the Nasdaq outpaced it, jumping nearly a full percent to six-forty-nine. Steady wins the long game, folks. But crypto? Oof. XRP took an absolute nosedive, crashing over fifty percent down to seventy-nine cents. Wild swings happen, which is why we don't panic. Long-term wealth is a marathon, not a sprint. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Green is green, even if it is just a tiny little sip today. The S&P 500 inched up zero point zero five percent to seven twenty four seventy five, practically whispering while tech carried the weight. The Nasdaq woke up and did some actual heavy lifting, gaining zero point six one percent to six fifty three sixty nine. Meanwhile, crypto land is taking a breather, with XRP pulling back two point two percent down to eighty cents. Nothing to sweat over, just normal market breathing. Zoom out, keep building those long-term bags, and let the noise fade. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal at https://low-anxiety-terminal.streamlit.app/."
 }
