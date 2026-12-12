@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-11 10:22 AM EST",
+    "last_updated": "2026-12-12 10:35 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 703.5,
-            "change": -2.93
+            "price": 705.29,
+            "change": 0.25
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 632.6,
-            "change": -3.23
+            "price": 640.57,
+            "change": 1.26
         },
         "XRP": {
             "ticker": "XRP-USD",
             "price": 0.78,
-            "change": 0.03
+            "change": 0.65
         }
     },
-    "daily_script": "Red day on the board, but we do not panic. The S&P slipped nearly three percent down to $703.50, and the Nasdaq took a three percent hit to $632.60. Tech and the broader market are catching a breather, which is totally normal in a healthy long-term game. Meanwhile, crypto is just chilling. XRP is flatlining at 78 cents, completely unfazed by the macro drama. The vibe today? Just a routine market reset. No stress, no FOMO, we just keep stacking for the long haul. I updated today's numbers on our free, zero-panic market terminal. Tap the pinned link to calculate your bag."
+    "daily_script": "Green screens and good vibes only today, fam. Let's check the bag. \n\nThe S&P 500 ticked up a steady quarter-percent to sit at seven-oh-five twenty-nine. Nothing crazy, just slow, boring, wealth-building motion. \n\nMeanwhile, tech and the Nasdaq said hold my coffee, ripping up one-point-two-six percent to six-forty fifty-seven. Growth stocks are flexing. \n\nOver in crypto, XRP is holding the line at seventy-eight cents, up a chill fraction of a percent. No panic selling here, just steady accumulation for the long haul. \n\nMarkets are looking healthy, stress is low, and your future self is gonna thank you for staying consistent. \n\nTrack it all stress-free on our free terminal\u2014link is pinned!"
 }
