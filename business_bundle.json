@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-13 08:42 AM EST",
+    "last_updated": "2026-12-14 09:00 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
@@ -14,9 +14,9 @@
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.79,
-            "change": 1.54
+            "price": 0.78,
+            "change": -1.05
         }
     },
-    "daily_script": "Green screens and good vibes only today, fam. Let's check the bag. \n\nThe S&P 500 inched up a chill quarter percent to seven-oh-five twenty-nine. Steady wins the race, no stress. \n\nMeanwhile, tech and the Nasdaq went to work, popping one-point-two-six percent to sit at six-forty fifty-seven. Growth is growing, we love to see it. \n\nOver in crypto, XRP caught a nice little wave, up one-point-five-four percent to seventy-nine cents. Just another green day building that long-term wealth without the grey hairs. \n\nTrack it stress-free on our free terminal at low-anxiety-terminal.streamlit.app."
+    "daily_script": "Green checks across the board today, and your long-term bag is quietly thanking you. The S&P 500 edged up a quarter percent to seven-hundred-five dollars, while tech kept things moving with QQQ jumping one-point-two-six percent to six-hundred-forty dollars. Crypto took a tiny breather, with XRP dipping just over one percent down to seventy-eight cents. Nothing to sweat\u2014it is just normal market breathing room. The overall vibe? Chill, steady, and making progress while you sleep. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
