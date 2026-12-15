@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-14 09:00 AM EST",
+    "last_updated": "2026-12-15 02:59 PM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 705.29,
-            "change": 0.25
+            "price": 697.81,
+            "change": 0.05
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 640.57,
-            "change": 1.26
+            "price": 633.99,
+            "change": 0.35
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.78,
-            "change": -1.05
+            "price": 0.75,
+            "change": 0.64
         }
     },
-    "daily_script": "Green checks across the board today, and your long-term bag is quietly thanking you. The S&P 500 edged up a quarter percent to seven-hundred-five dollars, while tech kept things moving with QQQ jumping one-point-two-six percent to six-hundred-forty dollars. Crypto took a tiny breather, with XRP dipping just over one percent down to seventy-eight cents. Nothing to sweat\u2014it is just normal market breathing room. The overall vibe? Chill, steady, and making progress while you sleep. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Stocks and crypto are just coasting today, and honestly? We love to see the chill. \n\nThe S&P 500 is sitting steady at $697.81, barely moving up zero point zero five percent. The Nasdaq is nudging higher, up zero point three five percent to $633.99. Meanwhile, crypto is keeping the good vibes going with XRP ticking up to seventy-five cents, gaining zero point six four percent. \n\nNo panic selling, no crazy rollercoasters\u2014just a quiet, green-tinted day to let those long-term bags quietly compound in the background. Days like this are a great reminder to zoom out and just let your money work for you. \n\nWant to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
