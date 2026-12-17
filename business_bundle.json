@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-17 01:27 AM EST",
-    "market_vibe": "Bearish",
+    "last_updated": "2026-12-17 11:41 PM EST",
+    "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": NaN,
-            "change": NaN
+            "price": 719.14,
+            "change": 3.3
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": NaN,
-            "change": NaN
+            "price": 667.39,
+            "change": 4.45
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.74,
-            "change": -87.61
+            "price": 0.76,
+            "change": 3.64
         }
     },
-    "daily_script": "Alright builders, let\u2019s talk about today\u2019s market vibe without losing our minds. While the big stock indices are doing their usual quiet grind, crypto is having an absolute plot twist. XRP just took a massive hit down to seventy-four cents, dropping over eighty-seven percent in a single day. Wild moves like this can make your heart skip a beat, but remember the golden rule: we are building long-term bags, not stressing over daily chaos. Zoom out, stick to your strategy, and don\u2019t let the red candles ruin your week. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Green candles everywhere, people. Today was an absolute vibe. \n\nThe S&P 500 climbed to 719, printing a solid three-point-three percent gain. And if you\u2019re holding tech, QQQ went full send, ripping four-and-a-half percent up to 667. Crypto isn't sitting this out either\u2014XRP is cruising at seventy-six cents, stacking another three-and-a-half percent. \n\nThis is what building long-term bags looks like. No panic, no noise, just steady upward momentum. \n\nWant to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
