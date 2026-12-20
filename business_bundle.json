@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19 11:10 PM EST",
+    "last_updated": "2026-12-20 11:41 PM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
@@ -14,9 +14,9 @@
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.79,
-            "change": 2.92
+            "price": 0.77,
+            "change": -2.36
         }
     },
-    "daily_script": "Stocks and crypto are green and the vibe is immaculate today. The S&P 500 climbed one point four eight percent to sit at seven hundred twenty-seven dollars, while the Nasdaq pushed higher, up one point five seven percent to six hundred seventy-seven dollars. Over in crypto, XRP caught a nice wave too, jumping two point nine two percent to seventy-nine cents. No panic, no complex charts\u2014just steady upward momentum building those long-term bags. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Stocks are absolutely cooking today. The S&P pumped one point four eight percent to sit at seven hundred twenty-seven dollars, and the Nasdaq followed right behind, ripping one point five seven percent up to six hundred seventy-seven. The macro vibe? Total green machine energy. Crypto\u2019s taking a tiny breather though, with XRP sliding two point three six percent down to seventy-seven cents. Nothing to sweat\u2014just normal market breathing room while equities run the show. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
