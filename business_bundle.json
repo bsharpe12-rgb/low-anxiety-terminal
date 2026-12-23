@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-20 11:41 PM EST",
+    "last_updated": "2026-12-23 12:34 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 727.39,
-            "change": 1.48
+            "price": 728.7,
+            "change": -0.38
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 677.9,
-            "change": 1.57
+            "price": 669.19,
+            "change": -1.3
         },
         "XRP": {
             "ticker": "XRP-USD",
             "price": 0.77,
-            "change": -2.36
+            "change": 266.06
         }
     },
-    "daily_script": "Stocks are absolutely cooking today. The S&P pumped one point four eight percent to sit at seven hundred twenty-seven dollars, and the Nasdaq followed right behind, ripping one point five seven percent up to six hundred seventy-seven. The macro vibe? Total green machine energy. Crypto\u2019s taking a tiny breather though, with XRP sliding two point three six percent down to seventy-seven cents. Nothing to sweat\u2014just normal market breathing room while equities run the show. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Today\u2019s market is basically taking a chill pill and doing a light stretch. The S&P dipped a tiny thirty-eight percent to seventy-eight, and the Nasdaq pulled back about one point three percent to six sixty-nine. Totally normal, zero panic. But look over at crypto and XRP went absolute beast mode, exploding over two hundred sixty percent to seventy-seven cents. Talk about a massive highlight reel play. Red days in the stock market are just the stadium lowering ticket prices for the long game, while crypto delivers a buzzer-beater. Build that bag steadily and keep the stress out of it. Check today's vibe and run your compound growth numbers on our free terminal at low-anxiety-terminal.streamlit.app."
 }
