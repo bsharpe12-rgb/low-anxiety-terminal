@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-23 12:34 AM EST",
+    "last_updated": "2026-12-24 12:29 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 728.7,
-            "change": -0.38
+            "price": 734.44,
+            "change": 78.77
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 669.19,
-            "change": -1.3
+            "price": 677.26,
+            "change": 120.59
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.77,
-            "change": 266.06
+            "price": 0.78,
+            "change": 74.09
         }
     },
-    "daily_script": "Today\u2019s market is basically taking a chill pill and doing a light stretch. The S&P dipped a tiny thirty-eight percent to seventy-eight, and the Nasdaq pulled back about one point three percent to six sixty-nine. Totally normal, zero panic. But look over at crypto and XRP went absolute beast mode, exploding over two hundred sixty percent to seventy-seven cents. Talk about a massive highlight reel play. Red days in the stock market are just the stadium lowering ticket prices for the long game, while crypto delivers a buzzer-beater. Build that bag steadily and keep the stress out of it. Check today's vibe and run your compound growth numbers on our free terminal at low-anxiety-terminal.streamlit.app."
+    "daily_script": "Green everywhere and the bulls are absolutely sprinting today. The S&P 500 is trading at seven hundred thirty four dollars after a massive seventy eight percent rip, and the tech heavy Nasdaq is straight-up melting faces up at six hundred seventy seven dollars with an insane one hundred twenty percent daily gain. Crypto isn't sitting this out either, with XRP pushing up to seventy eight cents on a seventy four percent surge. This is the kind of momentum that makes building long-term bags feel effortless. No stress, just pure upside. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal at low dash anxiety dash terminal dot streamlit dot app"
 }
