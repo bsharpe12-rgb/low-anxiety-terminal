@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-24 12:29 AM EST",
+    "last_updated": "2026-12-25 12:21 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 734.44,
-            "change": 78.77
+            "price": 740.23,
+            "change": 0.79
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 677.26,
-            "change": 120.59
+            "price": 680.84,
+            "change": 0.53
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.78,
-            "change": 74.09
+            "price": 0.81,
+            "change": 473.91
         }
     },
-    "daily_script": "Green everywhere and the bulls are absolutely sprinting today. The S&P 500 is trading at seven hundred thirty four dollars after a massive seventy eight percent rip, and the tech heavy Nasdaq is straight-up melting faces up at six hundred seventy seven dollars with an insane one hundred twenty percent daily gain. Crypto isn't sitting this out either, with XRP pushing up to seventy eight cents on a seventy four percent surge. This is the kind of momentum that makes building long-term bags feel effortless. No stress, just pure upside. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal at low dash anxiety dash terminal dot streamlit dot app"
+    "daily_script": "Green is green, family! The S&P climbed another point-seventy-nine percent to seven-forty. Tech and the Nasdaq are coasting up nearly half a percent to six-eighty. Steady, chill, long-term wealth building in action. But let us talk about the absolute outlier. XRP went vertical today, printing a massive four-hundred-seventy-three percent gain to eighty-one cents. Wild days in crypto, but remember why we are here: steady bags, zero panic, just consistency. Want to track today's numbers stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
