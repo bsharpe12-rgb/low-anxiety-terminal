@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-26 11:45 PM EST",
+    "last_updated": "2026-12-28 12:00 AM EST",
     "market_vibe": "Bullish",
     "market_data": {
         "S&P 500": {
@@ -14,9 +14,9 @@
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.8,
-            "change": -1.89
+            "price": 0.79,
+            "change": -194.05
         }
     },
-    "daily_script": "Stocks are green and the vibes are immaculate today. The S&P 500 climbed point-seven-nine percent up to seven-forty-twenty-three, and the Nasdaq added zero-point-fifty-three percent, cruising at six-eighty-point-eighty-four. Wall Street is just casually doing its thing, building our long-term bags without the drama. Meanwhile, crypto is taking a tiny breather, with XRP slipping one-point-eighty-nine percent down to eighty cents. Total non-event. This is just normal market noise, not a panic button moment. Zoom out, stick to your plan, and let compounding do the heavy lifting while you live your life. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Stocks are having a totally green day and keeping those long-term bags growing! The S&P 500 is up point seven nine percent to seven forty twenty-three, and the Nasdaq added zero point five three percent, cruising at six eighty eighty-four. Broad market vibe? Pure chill. But crypto is wild today. XRP took an absolute beating, dropping over one hundred ninety percent down to seventy-nine cents. Talk about a roller coaster! Remember, we are building wealth for the long haul, so zoom out and ignore the daily noise. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
