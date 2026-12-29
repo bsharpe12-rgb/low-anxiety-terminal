@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-28 12:00 AM EST",
-    "market_vibe": "Bullish",
+    "last_updated": "2026-12-29 03:03 AM EST",
+    "market_vibe": "Bearish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 740.23,
-            "change": 0.79
+            "price": 738.58,
+            "change": -0.22
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 680.84,
-            "change": 0.53
+            "price": 678.67,
+            "change": -0.32
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.79,
-            "change": -194.05
+            "price": 0.77,
+            "change": -175.19
         }
     },
-    "daily_script": "Stocks are having a totally green day and keeping those long-term bags growing! The S&P 500 is up point seven nine percent to seven forty twenty-three, and the Nasdaq added zero point five three percent, cruising at six eighty eighty-four. Broad market vibe? Pure chill. But crypto is wild today. XRP took an absolute beating, dropping over one hundred ninety percent down to seventy-nine cents. Talk about a roller coaster! Remember, we are building wealth for the long haul, so zoom out and ignore the daily noise. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "Stocks took a tiny breather today, but honestly? It is completely chill. The S&P dipped a fraction to 738, and the Nasdaq eased back to 678. Normal market physics, nothing to stress about. Now, crypto? Crypto decided to completely shatter the laws of math today. XRP printed a casual negative one-hundred-and-seventy-five percent. Yes, you heard that right, down to seventy-seven cents. Gravity broke. But if you are building a long-term bag, red days are just clearance sales for your future wealth. Keep your eyes on the horizon and your breathing steady. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
