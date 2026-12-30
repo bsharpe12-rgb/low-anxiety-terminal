@@ -1,22 +1,22 @@
 {
-    "last_updated": "2026-12-29 03:03 AM EST",
+    "last_updated": "2026-12-30 01:22 AM EST",
     "market_vibe": "Bearish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
-            "price": 738.58,
-            "change": -0.22
+            "price": NaN,
+            "change": NaN
         },
         "Nasdaq": {
             "ticker": "QQQ",
-            "price": 678.67,
-            "change": -0.32
+            "price": NaN,
+            "change": NaN
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.77,
-            "change": -175.19
+            "price": 0.75,
+            "change": -243.55
         }
     },
-    "daily_script": "Stocks took a tiny breather today, but honestly? It is completely chill. The S&P dipped a fraction to 738, and the Nasdaq eased back to 678. Normal market physics, nothing to stress about. Now, crypto? Crypto decided to completely shatter the laws of math today. XRP printed a casual negative one-hundred-and-seventy-five percent. Yes, you heard that right, down to seventy-seven cents. Gravity broke. But if you are building a long-term bag, red days are just clearance sales for your future wealth. Keep your eyes on the horizon and your breathing steady. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
+    "daily_script": "What is even happening today? Stocks are ghosting us with no data in sight, but crypto is out here breaking the laws of mathematics. XRP just plummeted two hundred and forty-three percent down to seventy-five cents. Yes, negative two hundred percent. The charts are officially glitching, and honestly? That is the exact kind of absolute chaos we live for. \n\nLook, days like this are why we don't panic-sell our long-term bags. The market's having an existential crisis, but your wealth-building journey is still on track. Just zoom out, breathe, and ignore the noise. \n\nWant to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal at https://low-anxiety-terminal.streamlit.app/"
 }
