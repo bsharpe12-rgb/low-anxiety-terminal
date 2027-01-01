@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-31 01:07 AM EST",
-    "market_vibe": "Bullish",
+    "last_updated": "2027-01-01 01:27 AM EST",
+    "market_vibe": "Bearish",
     "market_data": {
         "S&P 500": {
             "ticker": "SPY",
@@ -14,9 +14,9 @@
         },
         "XRP": {
             "ticker": "XRP-USD",
-            "price": 0.77,
-            "change": 317.63
+            "price": 0.74,
+            "change": -368.24
         }
     },
-    "daily_script": "Stop scrolling, because today is an absolute movie and you need to see what is happening right now. While traditional stocks are just chilling doing their thing, the crypto side of the ledger is having a complete main-character moment. Look at XRP, printing an unbelievable three hundred seventeen percent move today straight up to seventy-seven cents. That is not a typo, that is a face-melting breakout. If you are trying to build long-term bags, days like this remind us why we stay in the game\u2014the upside is limitless when momentum hits. No stress, no panic, just pure green candles. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal at https://low-anxiety-terminal.streamlit.app/"
+    "daily_script": "What is even happening to the market right now. If you are trying to build a long-term bag without losing your mind, let\u2019s look at the absolute chaos on the board. The S&P and the Nasdaq data are totally missing in action today, so the traditional markets are straight-up ghosting us. But crypto? Crypto woke up and chose absolute violence. XRP is sitting at seventy-four cents after a mind-boggling, reality-breaking drop of three hundred and sixty-eight percent today. Yes, you heard that right, math is broken, bags are heavy, and gravity is a suggestion. Look, days like this are wild, but we do not panic. We stay focused on the long game. Want to track this stress-free? Hit the pinned link for our free, no-nonsense market terminal."
 }
